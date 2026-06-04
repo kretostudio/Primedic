@@ -4,8 +4,7 @@ import { Footer } from "@/components/sections/footer";
 import { IletisimHero } from "@/components/iletisim/hero";
 import { IletisimContactForm } from "@/components/iletisim/contact-form";
 import { iletisim } from "@/lib/content.iletisim";
-
-const SITE_URL = "https://primedic.com.tr";
+import { SITE_URL } from "@/lib/site";
 
 const meta = {
   tr: {

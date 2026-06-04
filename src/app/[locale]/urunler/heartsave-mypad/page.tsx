@@ -8,8 +8,8 @@ import { ProductConnectivity } from "@/components/product/connectivity";
 import { ProductDetails } from "@/components/product/details";
 import { ProductCTA } from "@/components/product/cta";
 import { heartsaveMypad } from "@/lib/content.heartsave-mypad";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://primedic.com.tr";
 const CANONICAL = `${SITE_URL}/tr/urunler/heartsave-mypad`;
 
 const meta = {

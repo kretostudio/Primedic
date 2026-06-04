@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { PlaceholderPage } from "@/components/ui/placeholder-page";
-
-const SITE_URL = "https://primedic.com.tr";
+import { SITE_URL } from "@/lib/site";
 const TR_PATH = "/tr/terms";
 const EN_PATH = "/en/terms";
 

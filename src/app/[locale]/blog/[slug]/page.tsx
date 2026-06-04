@@ -13,9 +13,7 @@ import { urlForImage } from "@/sanity/lib/image";
 import type { Post } from "@/sanity/lib/types";
 import { dummyPosts } from "@/lib/dummy-posts";
 import { getLocale } from "next-intl/server";
-
-const SITE_URL = "https://primedic.com.tr";
-const DEFAULT_OG_IMAGE = "https://primedic.com.tr/og-image.png";
+import { SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/site";
 const DEFAULT_DESC_TR =
   "Primedic blog — kalp sağlığı, AED ve acil müdahale konularında uzman içerikler.";
 const DEFAULT_DESC_EN =

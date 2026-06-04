@@ -11,8 +11,7 @@ import { UseCases } from "@/components/sections/use-cases";
 import { FAQ } from "@/components/sections/faq";
 import { Footer } from "@/components/sections/footer";
 import { faq } from "@/lib/content";
-
-const SITE_URL = "https://primedic.com.tr";
+import { SITE_URL } from "@/lib/site";
 
 const meta = {
   tr: {
