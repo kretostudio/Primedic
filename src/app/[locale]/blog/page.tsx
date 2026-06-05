@@ -8,8 +8,7 @@ import { postsListQuery } from "@/sanity/lib/queries";
 import type { PostListItem } from "@/sanity/lib/types";
 import { dummyPosts } from "@/lib/dummy-posts";
 import { getLocale } from "next-intl/server";
-
-const SITE_URL = "https://primedic.com.tr";
+import { SITE_URL } from "@/lib/site";
 
 const meta = {
   tr: {

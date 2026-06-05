@@ -7,8 +7,8 @@ import { HakkimizdaSolutions } from "@/components/hakkimizda/solutions";
 import { HakkimizdaStory } from "@/components/hakkimizda/story";
 import { ProductCTA } from "@/components/product/cta";
 import { hakkimizda } from "@/lib/content.hakkimizda";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://primedic.com.tr";
 const CANONICAL = `${SITE_URL}/tr/hakkimizda`;
 
 const meta = {

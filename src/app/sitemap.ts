@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { client } from "@/sanity/lib/client";
-
-const SITE_URL = "https://primedic.com.tr";
+import { SITE_URL } from "@/lib/site";
 
 type SanityPost = { slug: string; publishedAt: string; language: string };
 

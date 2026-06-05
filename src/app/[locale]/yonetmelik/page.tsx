@@ -5,8 +5,8 @@ import { YonetmelikHero } from "@/components/yonetmelik/hero";
 import { YonetmelikRegulation } from "@/components/yonetmelik/regulation";
 import { ProductCTA } from "@/components/product/cta";
 import { yonetmelik } from "@/lib/content.yonetmelik";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://primedic.com.tr";
 const CANONICAL = `${SITE_URL}/tr/yonetmelik`;
 
 const meta = {

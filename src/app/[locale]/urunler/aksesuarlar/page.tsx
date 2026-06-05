@@ -5,8 +5,8 @@ import { MidCTA } from "@/components/sections/mid-cta";
 import { AksesuarHero } from "@/components/aksesuarlar/hero";
 import { AksesuarAccessories } from "@/components/aksesuarlar/accessories";
 import { aksesuarlar } from "@/lib/content.aksesuarlar";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://primedic.com.tr";
 const CANONICAL = `${SITE_URL}/tr/urunler/aksesuarlar`;
 
 const meta = {
