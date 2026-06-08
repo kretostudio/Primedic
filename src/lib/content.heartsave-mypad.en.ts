@@ -87,7 +87,7 @@ export const heartsaveMypad = {
     heading: "Discover the Device",
     description:
       "Watch a brief introductory video to explore the HeartSave myPAD's workflow and the operating principle of the CPR feedback sensor.",
-    youtubeId: "msKG9Ls4ecE",
+    videoSrc: "/videos/heartsave-mypad.mp4",
     posterSrc: "/images/product/video-poster.jpg",
     posterAlt:
       "HeartSave myPAD introductory video preview image",
